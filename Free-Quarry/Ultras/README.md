@@ -1,10 +1,10 @@
-# The Ultra Shelf — Twenty-Two Stones
+# The Ultra Shelf — Twenty-Three Stones
 
 **The current version of every Ultra Bloom. One file each. Working documents, not finished works.**
 
 An *Ultra* is a full treatment of a passage: the source language set verbatim from a named witness, a rendering bloomed from that source rather than adapted from an existing translation, a before-text for comparison, and — beside every verse — the recoveries. What the source says that English cannot carry, what was cut, and what was reached for and put back.
 
-From October 2026 a stone also closes with *a prayer to say*: the stone answering itself, in the first person, for the reader to speak aloud. It stands apart from the rendering and adds nothing to it. Psalm 131 is the first; older stones gain theirs as they are revisited.
+From October 2026 a stone also closes with *a prayer to say*: the stone answering itself, in the first person, for the reader to speak aloud. It stands apart from the rendering and adds nothing to it. Psalm 131 was the first; every stone on the shelf now carries one but Ecclesiastes 3, which stands as the house read it.
 
 Nothing here is finalised. **The stones stay open.** As the method tightens, earlier stones are brought forward: the Shema was bloomed in July and never chiselled, and was verified, cut and rebuilt six weeks later. That is the intended lifecycle, not a repair.
 
