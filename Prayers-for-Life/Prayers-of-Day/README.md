@@ -91,7 +91,7 @@ The section label names the script present: *The Greek Source* over Greek, *The 
 
 Every tablet in this folder, from 22 June 2026, by its day. The title opens the picture; the PDF and the Word file sit beside it.
 
-The latest is Tablet 181, Monday 28 December: 1 Thessalonians 5:11, [Build Up One the Other](1-Thessalonians-5-11-POD-Tablet.jpg).
+The latest is Tablet 183, Wednesday 30 December: 2 Chronicles 15:7, [There Is a Wage](2-Chronicles-15-7-POD-Tablet.jpg).
 
 [June](#june-2026) · [July](#july-2026) · [August](#august-2026) · [September](#september-2026) · [October](#october-2026) · [November](#november-2026) · [December](#december-2026)
 
@@ -334,6 +334,8 @@ The latest is Tablet 181, Monday 28 December: 1 Thessalonians 5:11, [Build Up On
 | 179 | Sun 27 | Proverbs 27:17 | [The Face of His Friend](Proverbs-27-17-POD-Tablet.jpg) | [PDF](Proverbs-27-17-POD-Tablet.pdf) · [Word](Proverbs-27-17-POD-Tablet.docx) |
 | 180 | Sun 27 | Proverbs 27:15–16 | [A Driving Drip](Proverbs-27-15-16-POD-Tablet.jpg) | [PDF](Proverbs-27-15-16-POD-Tablet.pdf) · [Word](Proverbs-27-15-16-POD-Tablet.docx) |
 | 181 | Mon 28 | 1 Thessalonians 5:11 | [Build Up One the Other](1-Thessalonians-5-11-POD-Tablet.jpg) | [PDF](1-Thessalonians-5-11-POD-Tablet.pdf) · [Word](1-Thessalonians-5-11-POD-Tablet.docx) |
+| 182 | Tue 29 | Philippians 1:6 | [This Very Thing](Philippians-1-6-POD-Tablet.jpg) | [PDF](Philippians-1-6-POD-Tablet.pdf) · [Word](Philippians-1-6-POD-Tablet.docx) |
+| 183 | Wed 30 | 2 Chronicles 15:7 | [There Is a Wage](2-Chronicles-15-7-POD-Tablet.jpg) | [PDF](2-Chronicles-15-7-POD-Tablet.pdf) · [Word](2-Chronicles-15-7-POD-Tablet.docx) |
 
 ### About the numbers
 
