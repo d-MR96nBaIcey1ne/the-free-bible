@@ -1,4 +1,4 @@
-# The Ultra Shelf — Twenty-Seven Stones
+# The Ultra Shelf — Twenty-Eight Stones
 
 **The current version of every Ultra Bloom. One file each. Working documents, not finished works.**
 
